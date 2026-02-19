@@ -1,0 +1,43 @@
+# Core Framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+websockets>=12.0
+
+# Database
+sqlmodel>=0.0.14
+psycopg[binary]>=3.1.0
+alembic>=1.13.0
+
+# Authentication
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+
+# Event Streaming
+kafka-python>=2.0.14
+
+# Caching
+redis>=5.0.0
+
+# Background Jobs
+apscheduler>=3.10.0
+
+# Validation & Serialization
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-multipart>=0.0.6
+
+# AI
+openai>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+httpx>=0.25.0
+
+# Optional: Dapr (comment out if not available)
+# dapr-sdk>=1.11.0
+
+# Optional: Observability
+# opentelemetry-api>=1.21.0
+# opentelemetry-sdk>=1.21.0
+# opentelemetry-exporter-otlp>=1.21.0

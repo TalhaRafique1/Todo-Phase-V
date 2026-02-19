@@ -1,0 +1,22 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: pubsub
+spec:
+  type: pubsub.kafka
+  version: v1
+  metadata:
+  - name: brokers
+    value: "kafka:29092"
+  - name: authType
+    value: "none"
+  - name: consumerGroup
+    value: "todo-backend"
+  - name: publishMaxMessageBytes
+    value: 1048576
+  - name: consumeBatchSize
+    value: 10
+  - name: maxMessageBytes
+    value: 1048576
+auth:
+  secretStore: env-secret-store

@@ -1,0 +1,18 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: statestore
+spec:
+  type: state.postgresql
+  version: v1
+  metadata:
+  - name: connectionString
+    value: "postgresql://postgres:postgres@postgres:5432/todo_db?sslmode=disable"
+  - name: tableName
+    value: "dapr_state_store"
+  - name: metadataTableName
+    value: "dapr_state_store_metadata"
+  - name: cleanupInterval
+    value: "1h"
+auth:
+  secretStore: env-secret-store
